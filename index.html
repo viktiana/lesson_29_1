@@ -6,43 +6,74 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        :root{
+        body{
+            margin: 0;
+        }
+
+        :root {
             --black-text: #000000;
             --white-text: #FFFFFF;
         }
 
-        #header{
+        #header {
+            width: 1512px;
+            height: 245.5px;
             text-align: center;
+            justify-content: center;
+            align-items: center;
             color: var(--black-text);
             background-color: #D9D9D9;
+            display: flex;
         }
 
-        
-        .main{
+
+        .main {
+            width: 1512px;
+            height: 319.15px;
             text-align: center;
+            justify-content: center;
+            align-items: center;
             color: var(--black-text);
             background-color: #BAB5B5;
+            display: flex;
         }
 
-         .section{
+        .section {
+            width: 907.7px;
+            height: 319.15px;
             text-align: center;
+            justify-content: center;
+            align-items: center;
             color: var(--white-text);
             background-color: #989595;
+            display: flex;
         }
 
-        .article{
+        .article {
+            width: 608px;
+            height: 319px;
             text-align: center;
+            justify-content: center;
+            align-items: center;
             color: var(--white-text);
             background-color: #716B6B;
+            display: flex;
+
+        }
+        .flex{
+            display: flex;
         }
 
-        #footer{
+        #footer {
+            width: 1512px;
+            height: 98.1px;
             text-align: center;
+            justify-content: center;
+            align-items: center;
             color: var(--black-text);
             background-color: #D9D9D9;
+            display: flex;
         }
-
-
     </style>
 </head>
 
@@ -56,13 +87,17 @@
             <p>Main</p>
         </section>
 
-        <section class="section">
-            <p>Section</p>
-        </section>
+        <div class="flex">
+            <section class="section">
+                <p>Section</p>
+            </section>
 
-        <article class="article">
-            <p>Article</p>
-        </article>
+            <article class="article">
+                <p>Article</p>
+            </article>
+        </div>
+
+
     </main>
 
     <footer id="footer">
